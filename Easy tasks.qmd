@@ -1,0 +1,22 @@
+---
+title: "Day 3 Tasks"
+format: html
+editor: visual
+---
+
+#### Creating and Storing vectors 
+Creating an a and b vector 
+```{r}
+vec_a = c(1,6)
+vec_b= c(2,4)
+
+#Now we can do a bunch of stuff 
+vec_a+vec_b
+
+vec_b- vec_a
+
+2*vec_a
+
+vec_a%*%vec_b
+```
+
